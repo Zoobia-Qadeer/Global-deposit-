@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts (optional for better look) -->
+  <link href="https://fonts.googleapis.com/css2?family=Rethink+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Rethink Sans', sans-serif;
+      height: 100%;
+      color: #fff;
+      overflow: hidden;
+    }
+
+    /* Background video container */
+    .video-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -1;
+      object-fit: cover;
+    }
+
+    .section2 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.6); /* dark overlay */
+    }
+
+    .my-container {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 50px;
+      border-radius: 12px;
+      backdrop-filter: blur(5px);
+    }
+
+    h2.color-dark {
+      font-size: 36px;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background-color: #ff784f;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s ease-in-out;
+    }
+
+    .btn:hover {
+      background-color: #f1f3e8;
+      color: #00234c;
+    }
+
+    @media (max-width: 768px) {
+      h2.color-dark {
+        font-size: 28px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .btn {
+        font-size: 14px;
+      }
+
+      .my-container {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video autoplay muted loop class="video-bg">
+    <source src="thankyou-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Thank You Section -->
+  <section class="section2">
+    <div class="my-container">
+      <h2 class="color-dark">Thank You for Becoming a Member!</h2>
+      <p>We will contact you soon regarding your membership request.</p>
+      <a href="index.html" class="btn">Back to Home</a>
+    </div>
+  </section>
+
+</body>
+</html>
